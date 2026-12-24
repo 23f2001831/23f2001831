@@ -1,60 +1,39 @@
-<!-- Header: GitHub shows the dark or light version to match each visitor's theme -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Kirandwip Paul. Data Science, IIT Madras. I turn raw data into models people actually use." src="assets/header-dark.svg" width="100%">
-</picture>
+<!-- Images live in assets/ and are drawn by scripts/. Each has a dark and a light version. -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Kirandwip Paul. Data Science, IIT Madras. I turn raw data into models people actually use." width="100%"></picture>
 
 <p align="center">
-  <a href="https://kirandwip.me"><b>kirandwip.me</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kirandwip-paul-40812025a/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:23f2001831@ds.study.iitm.ac.in">Email</a> &nbsp;·&nbsp;
+  <a href="https://kirandwip.me"><b>kirandwip.me</b></a> &emsp;
+  <a href="https://www.linkedin.com/in/kirandwip-paul-40812025a/">LinkedIn</a> &emsp;
+  <a href="mailto:23f2001831@ds.study.iitm.ac.in">Email</a> &emsp;
   <a href="https://kirandwip.me/resume.pdf">Resume</a>
 </p>
 
-### 01 · Shipped
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-activity-dark.svg"><img src="assets/heading-activity-light.svg" alt="My year on GitHub"></picture></h3>
 
-<!-- Project cards, two per row. Each links to the live app or the code. -->
+<!-- Redrawn every day by .github/workflows/activity.yml -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Chart of my GitHub activity over the last 12 months, one dot per day" width="100%"></picture>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-shipped-dark.svg"><img src="assets/heading-shipped-light.svg" alt="Things you can open"></picture></h3>
+
 <p>
-  <a href="https://se-sep-2026-team-052.vercel.app"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/vibe-studio-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/vibe-studio-light.svg">
-    <img alt="Vibe Studio: an AI co-writer for content teams" src="assets/vibe-studio-dark.svg" width="49%">
-  </picture></a>
-  <a href="https://keepyourspark.vercel.app"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/keep-your-spark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/keep-your-spark-light.svg">
-    <img alt="Keep Your Spark: stops free-tier apps from sleeping" src="assets/keep-your-spark-dark.svg" width="49%">
-  </picture></a>
-</p>
-<p>
-  <a href="https://nilgiri.iitmbs.org"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/nilgiri-portal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/nilgiri-portal-light.svg">
-    <img alt="Nilgiri House Portal: the community portal I built and run" src="assets/nilgiri-portal-dark.svg" width="49%">
-  </picture></a>
-  <a href="https://github.com/23f2001831/dl-genai-project-smartMCQ"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/smart-mcq-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/smart-mcq-light.svg">
-    <img alt="Smart MCQ Solver: answer ranking with an NLP ensemble" src="assets/smart-mcq-dark.svg" width="49%">
-  </picture></a>
+<a href="https://se-sep-2026-team-052.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vibe-studio-dark.svg"><img src="assets/vibe-studio-light.svg" alt="Vibe Studio: an AI co-writer for content teams" width="396"></picture></a>
+<a href="https://keepyourspark.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/keep-your-spark-dark.svg"><img src="assets/keep-your-spark-light.svg" alt="Keep Your Spark: stops free-tier apps from falling asleep" width="396"></picture></a>
+<a href="https://nilgiri.iitmbs.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nilgiri-portal-dark.svg"><img src="assets/nilgiri-portal-light.svg" alt="Nilgiri House Portal: a student community portal" width="396"></picture></a>
+<a href="https://github.com/23f2001831/dl-genai-project-smartMCQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smart-mcq-dark.svg"><img src="assets/smart-mcq-light.svg" alt="Smart MCQ Solver: ranks answer options with an NLP ensemble" width="396"></picture></a>
 </p>
 
-### 02 · Experience
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-people-dark.svg"><img src="assets/heading-people-light.svg" alt="One dot, one person"></picture></h3>
 
-**Web Admin, Nilgiri House** · IIT Madras BS · *2025 – 2026, two tenures*<br>
-Built and run [nilgiri.iitmbs.org](https://nilgiri.iitmbs.org): serverless API, JWT auth, role-based access and Row-Level Security.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/people-dark.svg"><img src="assets/people-light.svg" alt="5,000+ students the Nilgiri House portal is for. Top 15% of 3,000+ in the Cinema Audience Forecasting competition. 50+ students mentored." width="100%"></picture>
 
-### 03 · Now
+I'm **Web Admin of Nilgiri House**, a student role in the IIT Madras BS programme, for the 2025 and 2026 tenures. IIT Madras certified the work for 2025–26.
 
-Building an **agentic RAG system with evals**: answers that cite their sources, an agent that decides when to search again, and quality checks that run on every commit.
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-tools-dark.svg"><img src="assets/heading-tools-light.svg" alt="What I used, and where"></picture></h3>
 
-### 04 · Toolkit
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Grid of tools and the projects that use them, from TypeScript and React to scikit-learn and PyTorch" width="100%"></picture>
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,postgres,supabase,react,ts,docker,git,vercel,linux&perline=12" alt="Python, PyTorch, scikit-learn, FastAPI, PostgreSQL, Supabase, React, TypeScript, Docker, Git, Vercel, Linux">
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-now-dark.svg"><img src="assets/heading-now-light.svg" alt="Right now"></picture></h3>
 
-<sub>Also: pandas · XGBoost · Transformers · RAG · LLM agents · Playwright · GitHub Actions</sub>
+I'm building a **helper bot for IIT Madras BS students**. It answers academic questions, like exam dates or the marks needed to pass, from the official grading document and student handbook.
 
----
-
-<p align="center"><sub>Open to Data Science / AI Engineer internships and roles · the full story is at <a href="https://kirandwip.me">kirandwip.me</a></sub></p>
+I'm looking for internships and entry-level roles in data science and AI engineering. [Email me](mailto:23f2001831@ds.study.iitm.ac.in) or see the full story at [kirandwip.me](https://kirandwip.me).
