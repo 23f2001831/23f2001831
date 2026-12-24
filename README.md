@@ -1,61 +1,60 @@
-<!-- 
-  SETUP: Create a PUBLIC repo named exactly "23f2001831" (same as your username),
-  tick "Add a README", and paste this file's content in. It then shows on your profile.
-  Search for "TODO" and replace every placeholder before committing.
--->
-
-<h1 align="center">Hi, I'm Kirandwip Paul 👋</h1>
-
-<p align="center">
-  Web developer & data science student at <b>IIT Madras</b><br/>
-  I build full-stack web apps and explore data science and computer vision.
-</p>
+<!-- Header: GitHub shows the dark or light version to match each visitor's theme -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Kirandwip Paul. Data Science, IIT Madras. I turn raw data into models people actually use." src="assets/header-dark.svg" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kirandwip-paul-40812025a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:TODO_your_email@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://x.com/KirandwipPaul"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="TODO_portfolio_or_resume_link"><img src="https://img.shields.io/badge/Portfolio%20%2F%20Resume-64ffda?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://kirandwip.me"><b>kirandwip.me</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kirandwip-paul-40812025a/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:23f2001831@ds.study.iitm.ac.in">Email</a> &nbsp;·&nbsp;
+  <a href="https://kirandwip.me/resume.pdf">Resume</a>
 </p>
+
+### 01 · Shipped
+
+<!-- Project cards, two per row. Each links to the live app or the code. -->
+<p>
+  <a href="https://se-sep-2026-team-052.vercel.app"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/vibe-studio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/vibe-studio-light.svg">
+    <img alt="Vibe Studio: an AI co-writer for content teams" src="assets/vibe-studio-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://keepyourspark.vercel.app"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/keep-your-spark-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/keep-your-spark-light.svg">
+    <img alt="Keep Your Spark: stops free-tier apps from sleeping" src="assets/keep-your-spark-dark.svg" width="49%">
+  </picture></a>
+</p>
+<p>
+  <a href="https://nilgiri.iitmbs.org"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nilgiri-portal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/nilgiri-portal-light.svg">
+    <img alt="Nilgiri House Portal: the community portal I built and run" src="assets/nilgiri-portal-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://github.com/23f2001831/dl-genai-project-smartMCQ"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/smart-mcq-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/smart-mcq-light.svg">
+    <img alt="Smart MCQ Solver: answer ranking with an NLP ensemble" src="assets/smart-mcq-dark.svg" width="49%">
+  </picture></a>
+</p>
+
+### 02 · Experience
+
+**Web Admin, Nilgiri House** · IIT Madras BS · *2025 – 2026, two tenures*<br>
+Built and run [nilgiri.iitmbs.org](https://nilgiri.iitmbs.org): serverless API, JWT auth, role-based access and Row-Level Security.
+
+### 03 · Now
+
+Building an **agentic RAG system with evals**: answers that cite their sources, an agent that decides when to search again, and quality checks that run on every commit.
+
+### 04 · Toolkit
+
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,postgres,supabase,react,ts,docker,git,vercel,linux&perline=12" alt="Python, PyTorch, scikit-learn, FastAPI, PostgreSQL, Supabase, React, TypeScript, Docker, Git, Vercel, Linux">
+
+<sub>Also: pandas · XGBoost · Transformers · RAG · LLM agents · Playwright · GitHub Actions</sub>
 
 ---
 
-## 🧑‍💻 About me
-
-- 🎓 BS in Data Science and Applications at **IIT Madras**
-- 🌐 Full-stack web development (Flask, JavaScript) with a growing focus on data science
-- 🔭 Currently learning: **TODO** (e.g. system design, REST APIs, ML fundamentals)
-- 🎯 **Looking for:** TODO (e.g. software engineering / web developer internships and entry-level roles)
-- 📫 Best way to reach me: email or LinkedIn
-
-## 🛠️ Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,py,html,css,flask,git,github,vscode&perline=8" alt="Tech stack"/>
-</p>
-
-<!-- TODO: add only what you can confidently talk about in an interview, e.g. react, nodejs, mongodb, sqlite, postgres, docker, linux, pandas -->
-
-## 🚀 Featured projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| [**EasyPark – Vehicle Parking App**](https://github.com/23f2001831/Vehicle_Parking_App) | Flask-based multi-user vehicle parking management app built for the IITM BS MAD2 project. TODO: add 1 line on features (roles, booking, admin dashboard). | Flask, JavaScript |
-| [**Gesture-Controlled Virtual Mouse**](https://github.com/23f2001831/Gesture-Controlled-Virtual-Mouse) | Control the computer with hand gestures and voice commands using computer vision. TODO: say what you changed or added vs the original repo. | Python, MediaPipe, OpenCV |
-| [**Testify**](https://github.com/23f2001831/Testify) | TODO: one line on what it does | HTML |
-| [**pbl24**](https://github.com/23f2001831/pbl24) | TODO: one line on what it does | CSS |
-
-<!-- TIP: Pin these 4–6 repos on your profile too (Profile → Customize your pins). Each must have its own README with a screenshot and setup steps. -->
-
-## 📊 GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=23f2001831&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=23f2001831&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
-
-## 📫 Let's connect
-
-I'm open to internships and entry-level opportunities. If you're hiring or want to collaborate, message me on [LinkedIn](https://www.linkedin.com/in/kirandwip-paul-40812025a/) or by email.
-
-<p align="center"><i>Thanks for stopping by ⭐</i></p>
+<p align="center"><sub>Open to Data Science / AI Engineer internships and roles · the full story is at <a href="https://kirandwip.me">kirandwip.me</a></sub></p>
